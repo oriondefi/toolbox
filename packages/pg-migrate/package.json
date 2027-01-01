@@ -1,0 +1,17 @@
+
+{
+  "name": "@oriondefi/pg-migrate",
+  "version": "0.1.0",
+  "description": "SQL-native PostgreSQL migration management",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oriondefi/toolbox.git",
+    "directory": "packages/pg-migrate"
+  },
+  "engines": {
+    "node": ">=24 <25"
+  }
+}

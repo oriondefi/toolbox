@@ -1,0 +1,8 @@
+
+{
+  "name": "oriondefi-toolbox",
+  "version": "0.0.0",
+  "private": true,
+  "description": "ORION Toolbox monorepo",
+  "license": "MIT"
+}

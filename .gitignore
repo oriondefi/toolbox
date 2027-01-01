@@ -1,0 +1,31 @@
+
+# Dependency installations
+node_modules/
+
+# Compiled artifacts
+dist/
+build/
+
+# Test and coverage output
+coverage/
+test-results/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Developer machine artifacts
+.DS_Store
+Thumbs.db
+
+# Local logs
+*.log
+
+# TypeScript incremental build artifacts
+*.tsbuildinfo
