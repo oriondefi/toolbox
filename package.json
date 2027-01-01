@@ -1,8 +1,19 @@
-
 {
   "name": "oriondefi-toolbox",
   "version": "0.0.0",
   "private": true,
   "description": "ORION Toolbox monorepo",
-  "license": "MIT"
+  "license": "MIT",
+  "packageManager": "pnpm@12.31.0",
+  "engines": {
+    "node": ">=24 <25",
+    "pnpm": ">=12 <13"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.12",
+    "@types/node": "24.19.5",
+    "@vitest/coverage-v8": "5.1.2",
+    "typescript": "7.1.2",
+    "vitest": "5.1.2"
+  }
 }

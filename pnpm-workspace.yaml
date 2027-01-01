@@ -1,2 +1,22 @@
 packages:
   - "packages/pg-migrate"
+
+registry: "https://registry.npmjs.org/"
+
+# Maintain a single dependency lockfile.
+sharedWorkspaceLockfile: true
+
+# Prevent floating direct dependency versions.
+saveExact: true
+
+# Enforce engine and peer dependency compatibility.
+engineStrict: true
+strictPeerDependencies: true
+autoInstallPeers: true
+
+# Enforce the declared package manager.
+pmOnFail: error
+
+# Prevent unreviewed installation scripts.
+ignoreScripts: true
+strictDepBuilds: true
